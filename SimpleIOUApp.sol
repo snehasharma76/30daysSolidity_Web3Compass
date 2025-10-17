@@ -75,7 +75,6 @@ contract SimpleIOU{
         require(balances[msg.sender] >= _amount, "Insufficient balance");
         balances[msg.sender] -= _amount;
         _to.transfer(_amount);
-        balances[_to]+=_amount;
     }
     
     // Alternative transfer method using call()
@@ -87,7 +86,6 @@ contract SimpleIOU{
         balances[msg.sender] -= _amount;
         
         (bool success, ) = _to.call{value: _amount}("");
-        balances[_to]+=_amount;
         require(success, "Transfer failed");
     }
     
