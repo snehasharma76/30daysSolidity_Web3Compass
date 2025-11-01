@@ -1,0 +1,31 @@
+﻿课程名称,Day,难度等级,译者,原文,状态
+点击计数器,Day 1,初级,雷雷,https://builder-hub.notion.site/ClickCounter-Contract-1c15720a23ef8001ac8fd21470d611c5,完成
+存储姓名和简介,Day 2,初级,sun sun,https://builder-hub.notion.site/SaveMyName-Contract-1c15720a23ef801a8a42eedbae041ea9,完成
+投票站合约,Day 3,初级,Bala Chen,https://www.notion.so/PollStation-Contract-1c25720a23ef802c9d9be066debb9bbd?source=copy_link,完成
+拍卖行合约,Day 4,初级,禾,https://www.notion.so/AuctionHouse-Contract-1c35720a23ef80198952efbbe2554608?source=copy_link,完成
+管理控制,Day 5,初级,连接站 月球,https://www.notion.so/Admin-Only-Contract-1ca5720a23ef804cbd61dc3ca3d380df?source=copy_link,完成
+发送功能,Day 6,初级,He Shadow,https://www.notion.so/The-Ether-Piggy-Bank-1cd5720a23ef802dbd15e2a7b3a7f3d2?source=copy_link,完成
+IOU合约,Day 7,初级,Tian Titian,https://www.notion.so/Simple-IOU-Contract-1ce5720a23ef80acbcb9dda43b5f803f?source=copy_link,完成
+多币种支付合约,Day 8,初级,Tian Titian,https://www.notion.so/TipJar-Contract-1cf5720a23ef80e2acf8ebd862a85f27?source=copy_link,完成
+智能计算器合约,Day 9,初级,禾,https://builder-hub.notion.site/Smart-Calculator-1d05720a23ef803a86e3e16d534b51ab,完成
+链上健身记录器,Day 10,初级,Shuyi,https://builder-hub.notion.site/ActivityTracker-Contract-1d15720a23ef8065a8d4f1ccd61800e0,完成
+钱库控制合约 - Ownable,Day 11,中级,Bala Chen,https://www.notion.so/builder-hub/Masterkey-Contract-1d25720a23ef803db49dfc8693959f3c?source=copy_link,完成
+第一次ERC20合约,Day 12,中级,sun sun,https://www.notion.so/builder-hub/MyFirstToken-Contract-1d35720a23ef80b2b190c3b122c2290f?source=copy_link,完成
+预售功能设置,Day 13,中级,He Shadow,https://www.notion.so/builder-hub/PreorderTokens-1d45720a23ef80878624e2c98aab1552?source=copy_link,完成
+模块化金库系统 SafeDeposit 合约,Day 14,中级,He Shadow,https://builder-hub.notion.site/SafeDeposit-contract-1d55720a23ef80c1b2d0ebccd0fd594d?pvs=25,完成
+Gas节省方式,Day 15,中级,Shuyi,https://builder-hub.notion.site/Gas-Efficient-Voting-1d65720a23ef80dca7dcee996bbe510a?pvs=25,完成
+模块化的玩家配置文件系统 - delegatecall,Day 16,中级,禾,https://www.notion.so/PluginStore-Contract-1d75720a23ef803693fafcd0f7fdb162?source=copy_link,完成
+合约可升级性-Upgradeable Contracts,Day 17,中级,unisy,https://www.notion.so/UpgradeHub-1d85720a23ef80e59a26c747bdf1d968?source=copy_link,完成
+oracle预言机将现实世界数据加入合约,Day 18,中级,Tian Titian,https://www.notion.so/builder-hub/Oracle-Contract-1d95720a23ef801da5afebc5873bcbf5?source=copy_link,完成
+签名验证,Day 19,中级,雷雷,https://builder-hub.notion.site/SignThis-Contract-1da5720a23ef80d69ae9c1559ba48a82?pvs=25,完成
+重入攻击,Day 20,中级,连接站 月球,https://builder-hub.notion.site/FortKnox-Contract-1db5720a23ef80a4a303e3f1d63f8f3a?pvs=25,完成
+简易的NFT合约 - ERC721,Day 21,高级,Bala Chen,https://www.notion.so/SimpleNFT-1dc5720a23ef807da46fd1f75523bbb9?source=copy_link,完成
+去中心化彩票 - Chainlink VRF,Day 22,高级,Shuyi,https://www.notion.so/DecentralisedLottery-contract-1dd5720a23ef8030ab23ee0d8b2c2c2d?source=copy_link,未开始
+DeFi 借贷合约,Day 23,高级,sun sun,https://www.notion.so/LendingPool-Contract-1de5720a23ef80b69930c481a98072df?source=copy_link,完成
+去中心化托管 - Escrow,Day 24,高级,Rebecca9715,https://www.notion.so/DecentraliseEscrow-Contract-1de5720a23ef8007a888eca6b48df76f?source=copy_link,完成
+自动做市商合约,Day 25,高级,连接站 月球,https://www.notion.so/Automated-Market-Maker-1df5720a23ef807cac40e0ddc4e22224?source=copy_link,完成
+NFT市场合约学习内容,Day 26,高级,Bala Chen,https://www.notion.so/NFT-Marketplace-1df5720a23ef8040b753eacf7bd9beb4?source=copy_link,完成
+质押/定期/活期理财产品合约,Day 27,高级,Rebecca9715,https://builder-hub.notion.site/YieldFarming-Contract-1e25720a23ef8046ba76fcacffc66864?pvs=4,完成
+去中心化管理DAO,Day 28,高级,雷雷,https://builder-hub.notion.site/DecentralisedGovernance-Contract-1e25720a23ef8014a8caf30dca28fb9b,完成
+稳定币,Day 29,高级,Rebecca9715,https://builder-hub.notion.site/StableCoin-Contract-1e35720a23ef809f9875e8e244964c5b,完成
+Mini-交易所,Day 30,高级,Bala Chen,https://builder-hub.notion.site/Day-30-The-Final-Build-Your-Own-Mini-DEX-1e45720a23ef80debfd5e4507d43b4ed,完成
